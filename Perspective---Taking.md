@@ -22,3 +22,13 @@ The Chinese government emphasized that they did not agree with Morey’s positio
 ![](https://www.wamc.org/sites/wamc/files/201909/hong_kong_protest.jpg)
 Protestors in Hong Kong | 
 URL: https://www.wamc.org/sites/wamc/files/201909/hong_kong_protest.jpg
+
+
+
+
+Sources:
+
+“The Hong Kong Protests Explained in 100 and 500 Words.” BBC News, BBC, 28 Nov. 2019, www.bbc.com/news/world-asia-china-49317695.
+
+Yglesias, Matthew. “The Raging Controversy over the NBA, China, and the Hong Kong Protests, Explained.” Vox, Vox, 7 Oct. 2019, www.vox.com/2019/10/7/20902700/daryl-morey-tweet-china-nba-hong-kong. 
+
