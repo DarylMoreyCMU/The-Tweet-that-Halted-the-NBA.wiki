@@ -36,11 +36,15 @@ Team Objective: Project completion & quality of the final outcome
 ## Meeting Schedules: 
 ### 21 February 2021 (meeting duration: 1 hour)
 ***
+Meeting notes
 * Brainstorm of the project
 * Distribution of work for Staging Post #1
-* 
+* incorporation of VR - emphasis on perspective
+* storytelling arc
+* Main antagonist? - China
 
-### 1 March 2021 (meeting duration: 1 hour)
+### 1 March 2021 (meeting duration: 30 minutes)
 ***
-
+* Finalization of staging post
+* Writing of elevator pitch
 
