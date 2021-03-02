@@ -31,13 +31,16 @@ Team Objective: Project completion & quality of the final outcome
 * Why are you telling this story and not another one based on the various options?
 * Is the story you are telling a dominant narrative in the culture or a counter-narrative? 
 
-Collaboration: Yunseong Jung
+## Collaboration: Yunseong Jung
 
-Schedule: 
-First meeting - 21 February 2021 (Estimated meeting duration: 1 hour)
+## Meeting Schedules: 
+### 21 February 2021 (meeting duration: 1 hour)
 ***
+* Brainstorm of the project
+* Distribution of work for Staging Post #1
+* 
 
-Organization - 1 March 2021 (Estimated meeting duration: 30 minuntes - 1 hour)
+### 1 March 2021 (meeting duration: 1 hour)
 ***
 
 
