@@ -1,8 +1,7 @@
-Github: 
-Google Drive: 
+Github: https://github.com/DarylMoreyCMU/Daryl-Morey
 
 ### **Communication:** (email/phone#)
-* Chris Angelov - cangelov@аndrew.cmu.edu/484-757-0077
+* Chris Angelov - cangelov@andrew.cmu.edu/484-757-0077
 * Miles Maltbia - mmaltbia@andrew.cmu.edu/708-897-6881
 * Natasha Puri - npuri@andrew.cmu.edu/412-580-0373
 * Yunseong Jung - yunseonj@andrew.cmu.edu/949-562-0966
@@ -36,15 +35,18 @@ Team Objective: Project completion & quality of the final outcome
 ## Meeting Schedules: 
 ### 21 February 2021 (meeting duration: 1 hour)
 ***
-Meeting notes
+Meeting Notes:
 * Brainstorm of the project
 * Distribution of work for Staging Post #1
-* incorporation of VR - emphasis on perspective
-* storytelling arc
+* Incorporation of VR - emphasis on perspective
+* Storytelling arc
 * Main antagonist? - China
 
 ### 1 March 2021 (meeting duration: 30 minutes)
 ***
+Meeting Notes:
 * Finalization of staging post
-* Writing of elevator pitch
+* Elevator pitch
+* Project process discussion
+* Project rubric review
 
