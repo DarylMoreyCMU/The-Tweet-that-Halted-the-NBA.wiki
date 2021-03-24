@@ -1,15 +1,7 @@
-### Storyboard #1
+[Storyboard #1](https://drive.google.com/file/d/1jEvb0KIaJ6YIK_KxIbRYBcR3IQVoaPsl/view?usp=sharing)
 
-| S No. | Script | Visual |
-| --- | --- | --- |
-| 1.| Daryl Morey sitting courtside by a basketball game  | |
-| 2.| He tweets from his phone, in support of Hong Kong protestors  | --- |
-| 3.| We visually see the tweet being “shared”   | --- |
-| 4.| We see strangers pick up their phones and retweet their support  | --- |
-| 5.| Hong Kong protests gain further recognition and support  | --- |
-| 6.| A Chinese government official sees the tweet and is deeply angered  | --- |
-| 7.| His superior contacts the NBA and strings are pulled behind the scenes | --- |
-| 8.| A year later, Daryl Morey resigns | --- |
+This storyboard aims to take the audience through a journey, exposing them to multiple perspectives within the same narrative. It opens with Daryl Morey expressing his opinion and support for Hong Kong protestors. It then shows the perspective of the general public, as they echo his sentiment and give their support. 
+Next, the audience sees Hong Kong protests demanding their democratic rights with an increased fervour, highlighting the further recognition they’d gained from the support of the international community. Switching perspectives to the Chinese side, we see angered officials contacting the NBA administration, and finally, a year later, Daryl Morey resigns.
 
 [Storyboard #2](https://docs.google.com/document/d/1CXVo43m-O80veS0xClTClCoegaGI6zdC5FV8opsL04o/edit?usp=sharing)
 
