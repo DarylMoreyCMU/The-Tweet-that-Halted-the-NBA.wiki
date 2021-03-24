@@ -11,8 +11,9 @@
 | 7.| His superior contacts the NBA and strings are pulled behind the scenes | --- |
 | 8.| A year later, Daryl Morey resigns | --- |
 
+[Storyboard #2](https://docs.google.com/document/d/1CXVo43m-O80veS0xClTClCoegaGI6zdC5FV8opsL04o/edit?usp=sharing)
 
-
+This storyboard demonstrates the controversy from the perspective of Daryl Morey. Our group's main idea to portray with this storyboard is the conflict between moral choices to make. By the first amendment, everyone has a right to share their opinions in America. However, if sharing one's opinion damages the whole, this storyboard questions if it would be the right choice to make. We do not know if Daryl Morey knew the possible consequences of his actions. Still, he decided to publicize the situation in Hong Kong through social media, which caused the relationship between the NBA and Chinese sponsors to be damaged. While this storyboard mainly focuses on Daryl Morey's perspective, it also gives the audience a chance to make their own choices if they were in the same situation. 
 
 
 [Storyboard #3](https://docs.google.com/document/d/1z_m4ox2PWRQ8I2k3gfAurqu0makeYPKTSLHKOu-5Drs/edit?usp=sharing) (actual storyboard)
