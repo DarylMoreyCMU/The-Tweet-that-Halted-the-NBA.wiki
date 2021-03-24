@@ -8,6 +8,29 @@ Github: https://github.com/DarylMoreyCMU/Daryl-Morey
 
 Team Objective: Project completion & quality of the final outcome
 
+# Staging Post #2 - Thursday 25 March 2021
+## Team Charter
+
+As a group, we decided we needed to work as diligently as possible without over stressing ourselves. Respect is of utmost importance and if a team member has a genuine reason or concern, we must address it as a team and work together on it moving forward. As a major topic of this class, we also decided that we needed to understand each other’s perspectives and walk in each other’s shoes. Our goal is to create a project of quality work that will help explain the perspectives of the Daryl Morrey situation that occurred just a few short years back. We have created a group chat in messages in order to communicate amongst each other. In the group chat, we organize meeting times while organizing the goals for the week. Every group member is supposed to attend every meeting that we organize in the groupchat. However, if a member cannot make a meeting for whatever reason, he or she is supposed to alert the group chat so we can reconvene at a later date. Another one of our goals is producing work that is on time and of great quality.
+
+Yunseong Jung will focus on the storytelling aspect of the project. He has been developing the story arc of the story and how we can truly retain the perspective of both sides throughout the experience. Natasha will also help create the storyboard. We devoted half of our team on working the storyboard because this is the most important aspect of the VR experience. Chris and I will focus more on the VR component itself and give feedback on the storyboard. This way, we will have plenty of collaboration throughout making the story and we can get as many ideas for the experience as possible. We have weekly zoom meetings in order to establish our accomplishments and goals of the week and we also discuss our strengths and weaknesses so we can become better moving forward. Since we are working so collaboratively in each step of the project, there should be little long term miscommunication within the team. However, if there is miscommunication, we set up another meeting in order to sort it out.
+
+In essence:
+Natasha- Daryl Morey Storyboard
+Yunseong- Daryl Morey Storyboard
+Chris- Feedback and Adam Silver Storyboard
+Miles- Team Charter and Adam Silver Storyboard
+
+## Tentative Schedule
+On the week of March 22, we plan on solidifying our plan for what the experience should look like and what it should entail. We will also review feedback that peers and instructors give us.
+On the week of March 29, we plan on prototyping our experience. We will begin to make 360 degree images of what the experience will look like. This will help determine if our plan is viable and will help decide if we need to make any minor tweaks to the storyboard.
+
+##Debrief
+We actually utilized the team debrief of Staging Post 1 in Staging Post 2. We noticed that our collaboration and communication could have been better, so we worked together early in order to complete the staging post and begin the project development.
+Creative teams work together by working collaboratively to develop ideas together. Without this crucial aspect, it would be hard to come up with ideas together and implement those ideas into a reality. The entire goal of a creative team is to appeal to the stakeholders that it is creating a product or service for. In making this VR experience, we need to make sure we give a genuine reenactment of the Daryl Morrey situation, while still appealing to the stakeholders.
+
+
+
 # Staging Post #1 - Tuesday 2 March 2021
 ## Sport and Culture: Chris Angelov
 * What is the sport controversy that your project is focusing upon?
