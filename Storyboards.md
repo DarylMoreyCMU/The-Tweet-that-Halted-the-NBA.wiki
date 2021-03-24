@@ -10,3 +10,15 @@
 | 6.| A Chinese government official sees the tweet and is deeply angered  | --- |
 | 7.| His superior contacts the NBA and strings are pulled behind the scenes | --- |
 | 8.| A year later, Daryl Morey resigns | --- |
+
+
+
+
+Storyboard #3
+
+https://docs.google.com/document/d/1z_m4ox2PWRQ8I2k3gfAurqu0makeYPKTSLHKOu-5Drs/edit?usp=sharing (actual storyboard)
+This storyboard focuses on the perspective of Adam Silver and his behavior in relation to Daryl Morey’s tweet and the accompanying consequences. Silver is the Commissioner of the NBA and is accountable to team owners and his responsibilities are to make sure everything runs smoothly from player contracts to broadcasting deals. Therefore, once Daryl Morey’s tweet was released, Silver had to act fast to fulfill his obligation to stakeholders and protect his job. In press releases and statements, Silver and other NBA officials distanced themselves from Morey in order to preserve the NBA’s relationship with Chinese TV networks and companies. However, this attempt proved futile and apparently, Chinese Basketball officials later asked Silver to fire Morey. Our group believes that Adam Silver decided to not fire Morey because he sincerely regretted his actions and believed in Morey’s First Amendment right to Free Speech.  After further research, we discovered that Silver has proven to be selfless and understanding throughout his career as NBA Commissioner so our group believes he truly does regret all the suffering that Daryl Morey endured. Silver would publicly state in interviews that firing or fining Morey is out of the question but our group believes that this was Silver’s way of defending Morey. In this storyboard, Silver goes through an almost villain to hero arc as we are trying to show growth from Silver for understanding why Morey acted the way that he did and that he was justified in doing so. 
+
+
+
+
