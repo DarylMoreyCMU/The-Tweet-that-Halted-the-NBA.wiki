@@ -15,11 +15,15 @@ As a group, we decided we needed to work as diligently as possible without over 
 
 Yunseong Jung will focus on the storytelling aspect of the project. He has been developing the story arc of the story and how we can truly retain the perspective of both sides throughout the experience. Natasha will also help create the storyboard. We devoted half of our team on working the storyboard because this is the most important aspect of the VR experience. Chris and I will focus more on the VR component itself and give feedback on the storyboard. This way, we will have plenty of collaboration throughout making the story and we can get as many ideas for the experience as possible. We have weekly zoom meetings in order to establish our accomplishments and goals of the week and we also discuss our strengths and weaknesses so we can become better moving forward. Since we are working so collaboratively in each step of the project, there should be little long term miscommunication within the team. However, if there is miscommunication, we set up another meeting in order to sort it out.
 
-In essence:
+### In essence:
 Natasha- Daryl Morey Storyboard
+
 Yunseong- Daryl Morey Storyboard
+
 Chris- Feedback and Adam Silver Storyboard
+
 Miles- Team Charter and Adam Silver Storyboard
+
 
 ## Tentative Schedule
 On the week of March 22, we plan on solidifying our plan for what the experience should look like and what it should entail. We will also review feedback that peers and instructors give us.
