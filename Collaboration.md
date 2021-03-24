@@ -25,7 +25,7 @@ Miles- Team Charter and Adam Silver Storyboard
 On the week of March 22, we plan on solidifying our plan for what the experience should look like and what it should entail. We will also review feedback that peers and instructors give us.
 On the week of March 29, we plan on prototyping our experience. We will begin to make 360 degree images of what the experience will look like. This will help determine if our plan is viable and will help decide if we need to make any minor tweaks to the storyboard.
 
-##Debrief
+## Debrief
 We actually utilized the team debrief of Staging Post 1 in Staging Post 2. We noticed that our collaboration and communication could have been better, so we worked together early in order to complete the staging post and begin the project development.
 Creative teams work together by working collaboratively to develop ideas together. Without this crucial aspect, it would be hard to come up with ideas together and implement those ideas into a reality. The entire goal of a creative team is to appeal to the stakeholders that it is creating a product or service for. In making this VR experience, we need to make sure we give a genuine reenactment of the Daryl Morrey situation, while still appealing to the stakeholders.
 
