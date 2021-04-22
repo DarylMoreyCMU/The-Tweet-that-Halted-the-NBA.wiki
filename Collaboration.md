@@ -28,7 +28,8 @@ https://docs.google.com/document/d/1hV5KxBFNwPxfjnfzvfTGInNsxNO1S-OhoZUlZHHps4Y/
 
 Following the De-Brief, the team was not the most successful at addressing flaws we identified. There were still a couple lapses in communication but with the help of Korryn, we were able to plan out the remaining time we had and try to better set ourselves up for Staging Post 4. One thing we believe we improved from the de-brief was communication as there were no longer periods of inactivity in the group chat but instead group members would communicate with the team if they would not be in class that day or able to show up to the team meeting, 
 
-Criteria for Peer Evaluations: Getting Work Done on Time, Collaboration, and Showing up To Meetings.
+Criteria for Peer Evaluations:
+ Getting Work Done on Time, Collaboration, and Showing up To Meetings.
 
 # Staging Post #2 - Thursday 25 March 2021
 ## Team Charter
