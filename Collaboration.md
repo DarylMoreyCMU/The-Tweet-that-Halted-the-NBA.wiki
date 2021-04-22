@@ -8,6 +8,25 @@ Github: https://github.com/DarylMoreyCMU/Daryl-Morey
 
 Team Objective: Project completion & quality of the final outcome
 
+Staging Post #3- 22 April 2021
+Team Charter
+
+Together we were able to come to a plan that allowed us to complete the work in an efficient manner while making sure to divide the workload evenly. While there have been occasional problems with attendance and communication, the team has been able to sort these problems out and efficiently allocate work to each team member that focuses on their strengths and ensures an even amount of work is done. We also met with Korryn to help sort out our minor issues and we came together as a team and decided on deadlines for when work needed to be completed and when we would come together to review it and make sure everyone's work was done well.
+
+Distribution:
+Chris: Storyboard document, Feedback document, and Team Charter 
+Natasha: Wireframe and Prototype
+Miles: Trailer
+Yunseong: Wireframe and Prototype
+
+
+Team De-Brief:
+https://docs.google.com/document/d/1hV5KxBFNwPxfjnfzvfTGInNsxNO1S-OhoZUlZHHps4Y/edit?usp=sharing
+
+Following the De-Brief, the team was not the most successful at addressing flaws we identified. There were still a couple lapses in communication but with the help of Korryn, we were able to plan out the remaining time we had and try to better set ourselves up for Staging Post 4. One thing we believe we improved from the de-brief was communication as there were no longer periods of inactivity in the group chat but instead group members would communicate with the team if they would not be in class that day or able to show up to the team meeting, 
+
+Criteria for Peer Evaluations: Getting Work Done on Time, Collaboration, and Showing up To Meetings.
+
 # Staging Post #2 - Thursday 25 March 2021
 ## Team Charter
 
