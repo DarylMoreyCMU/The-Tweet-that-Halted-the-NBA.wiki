@@ -8,8 +8,8 @@ Github: https://github.com/DarylMoreyCMU/Daryl-Morey
 
 Team Objective: Project completion & quality of the final outcome
 
-Staging Post #3- 22 April 2021
-Team Charter
+# Staging Post #3- 22 April 2021
+# Team Charter
 
 Together we were able to come to a plan that allowed us to complete the work in an efficient manner while making sure to divide the workload evenly. While there have been occasional problems with attendance and communication, the team has been able to sort these problems out and efficiently allocate work to each team member that focuses on their strengths and ensures an even amount of work is done. We also met with Korryn to help sort out our minor issues and we came together as a team and decided on deadlines for when work needed to be completed and when we would come together to review it and make sure everyone's work was done well.
 
