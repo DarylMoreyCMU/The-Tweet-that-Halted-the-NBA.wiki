@@ -15,8 +15,11 @@ Together we were able to come to a plan that allowed us to complete the work in 
 
 Distribution:
 Chris: Storyboard document, Feedback document, and Team Charter 
+
 Natasha: Wireframe and Prototype
+
 Miles: Trailer
+
 Yunseong: Wireframe and Prototype
 
 
