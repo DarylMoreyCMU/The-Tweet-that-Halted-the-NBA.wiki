@@ -28,6 +28,14 @@ https://docs.google.com/document/d/1hV5KxBFNwPxfjnfzvfTGInNsxNO1S-OhoZUlZHHps4Y/
 
 Following the De-Brief, the team was not the most successful at addressing flaws we identified. There were still a couple lapses in communication but with the help of Korryn, we were able to plan out the remaining time we had and try to better set ourselves up for Staging Post 4. One thing we believe we improved from the de-brief was communication as there were no longer periods of inactivity in the group chat but instead group members would communicate with the team if they would not be in class that day or able to show up to the team meeting, 
 
+### Expectations from Team Members:
+We selected these 5 criteria for our evaluations because these clearly outline the qualities that we value as a team. We think that these criteria encapsulate what it means to be an effective team member as in being reliable, productive and supportive.
+1. **Meeting deadlines:** Each team member should be able to deliver and complete their portion of the workload by the dates we decided on, as a team. 
+2. **Quality of work:** Each team member should deliver their work to the level of quality decided upon during meetings.
+3. **Attendance and engagement at meetings:** Each team member should be present for the team meetings that the group holds. When present during meetings, each member should be engaged and participative, offering ideas and actively contributing in discussions. 
+4. **Support for other team members:** Each team member should be ready to provide support or any kind of feedback or help that another team member may require. They should be understanding and supportive.
+5. **Clear communication:** If a team member is unable to make it for a meeting or be able to complete their assigned portion of the work by the agreed upon deadline, they must communicate this to the team in a timely manner so that the team may be able to adjust its plan and provide any support or help as required.
+
 Criteria for Peer Evaluations:
  Getting Work Done on Time, Collaboration, and Showing up To Meetings.
 
