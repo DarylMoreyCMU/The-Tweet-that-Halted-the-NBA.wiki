@@ -10,7 +10,7 @@
 ### [Storyboards](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki/Storyboards)
 * [Wireframe](https://drive.google.com/file/d/1l3bmTsiMWQicpqxTKk9HIER1qbbna7Qp/view?usp=sharing)
 * [Prototype](https://docs.google.com/presentation/d/1m08ncDBUbFt0MXP5LSASMmMvVGCs7I8rV_M7yGRXu2s/edit?usp=sharing)
-* [Trailer](https://youtu.be/w8F4qRuXw78)
+* [Trailer](https://youtu.be/vhHMXq_m0UY)
 
 ## Implementation
 ### [Experience Statement](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki/Experience-Statement)
