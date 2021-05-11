@@ -1,4 +1,5 @@
-## [Home](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki)### [Collaboration](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki/Collaboration)
+## [Home](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki)
+### [Collaboration](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki/Collaboration)
 
 ## Introduction
 ### [Culture and Sports](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki/Culture-and-Sports)
