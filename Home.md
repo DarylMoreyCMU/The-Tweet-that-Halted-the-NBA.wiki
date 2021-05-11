@@ -1,6 +1,6 @@
 # About
 
-![](https://imgur.com/a/x48UKlc)
+![](https://i.imgur.com/gFDxgz5.png)
 
 [The Tweet that Halted the NBA](https://github.com/DarylMoreyCMU/The-Tweet-that-Halted-the-NBA/wiki) is a student project for the course: Sports, Culture, and Conflict. 
 
