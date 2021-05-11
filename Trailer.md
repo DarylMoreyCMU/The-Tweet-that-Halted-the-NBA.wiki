@@ -1,3 +1,3 @@
-[Trailer](https://youtu.be/w8F4qRuXw78)
+[Trailer](https://youtu.be/vhHMXq_m0UY)
 
-Here is the trailer that we have been working on!
+Here is the final trailer that we spent so much time working on!
