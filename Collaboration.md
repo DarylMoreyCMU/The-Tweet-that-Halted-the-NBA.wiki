@@ -8,6 +8,45 @@ Github: https://github.com/DarylMoreyCMU/Daryl-Morey
 
 Team Objective: Project completion & quality of the final outcome
 
+Staging Post 4 - 11 May 2021
+
+For Staging Post 4, the responsibilities of each team member were:
+
+Chris- Experience Statement, Feedback Document, and Team Charter.
+
+Natasha- Revising Wireframe and Prototype
+
+Yunseong- Revising Wireframe and Prototype and Creating Material Archive
+
+Miles- Revising and Completing Trailer.
+
+The group worked together to complete the Team Biographies and the Final Presentation.
+
+We continued to communicate mostly through text and the group chat through which we assigned due dates for work and figured out availabilities for when we could meet as a team. There were no conflicts between team members during Staging Post 4 but if there were we would have resolved them through either open communication between group members or asking one of the instructors to help us resolve our tensions. 
+
+Due Dates: 
+Sunday May 2: Finish the Presentation and revise each other's slides while also practicing it 3-4 times.
+
+Saturday May 8th: Everyone should have completed their individual work by May 8th. Then, we will each review each other's work and provide feedback before the final meeting on the 11th.
+
+Tuesday May 11th:
+ Last meeting as a team in which we will make the necessary changes to each of our deliverables and then also run through the presentation one more time. Lastly, we will organize GitHub and make sure everything is in order before submitting it. 
+
+Staging Post 3 DeBrief:https://docs.google.com/document/d/14t108gdgtMmppvEMXLKcM5e3DNcJC3z4n7esibLsmlo/edit?usp=sharing
+
+The biggest takeaways we had from Staging Post 3 were that we needed to be better at communicating with each other and that we needed to meet more often as a group as that is when we are the most productive. For communication, we messaged more often through the group chat and regularly checked in with one another to make sure that we were still on track to complete everything on time. We also made sure to schedule more Zoom work sessions to make sure that we could work together as a team more often which would ensure that we were all on the same page. 
+
+Criteria for Staging Post 4 Peer Evaluations:
+Meeting deadlines: This criterion checks whether each group member was able to deliver and complete their portion of the workload by the dates we decided on, as a team during our project’s iterations. 
+Quality of work: This criterion is a check on the quality of the work that each member submits during iterations of the Staging Post. 
+Attendance and engagement at meetings: This criterion checks whether each member was present for the team meetings that our group held. When present during meetings, this also assesses whether they were engaged and participative, offering ideas and actively contributing in discussions. 
+Support for other team members: This criterion evaluates whether each team member is ready to provide support or any kind of feedback or help that another team member may require. It evaluates how understanding they are and supportive if the need arises.
+Clear communication: This criterion is really important. If a team member is unable to make it for a meeting or be able to complete their assigned portion of the work by the agreed-upon deadline, are they able to communicate this to the team in a timely manner so that the team may be able to adjust their plan and provide any support or help as required.
+
+Lastly, as a team, we are required to present our findings of the Daryl Morey controversy in a united way but this can be difficult as each team member has different cultural values. To ensure that we had similar stances on the various stakeholders involved, we each shared our opinions on the controversy very early on. As we kept conducting research and learning more in the course, our views kept converging which made it much easier for us to create an experience together as we all had very similar visions to what we wanted the experience to be and how we should portray each stakeholder in the controversey.
+ 
+
+
 # Staging Post #3- 22 April 2021
 # Team Charter
 
@@ -26,7 +65,7 @@ Yunseong: Wireframe and Prototype
 Team De-Brief:
 https://docs.google.com/document/d/1hV5KxBFNwPxfjnfzvfTGInNsxNO1S-OhoZUlZHHps4Y/edit?usp=sharing
 
-Following the De-Brief, the team was not the most successful at addressing flaws we identified. There were still a couple lapses in communication but with the help of Korryn, we were able to plan out the remaining time we had and try to better set ourselves up for Staging Post 4. One thing we believe we improved from the de-brief was communication as there were no longer periods of inactivity in the group chat but instead group members would communicate with the team if they would not be in class that day or able to show up to the team meeting, 
+Following the De-Brief, the team was not the most successful at addressing flaws we identified. There were still a couple of lapses in communication but with the help of Korryn, we were able to plan out the remaining time we had and try to better set ourselves up for Staging Post 4. One thing we believe we improved from the de-brief was communication as there were no longer periods of inactivity in the group chat but instead group members would communicate with the team if they would not be in class that day or able to show up to the team meeting, 
 
 ### Expectations from Team Members:
 We selected these 5 criteria for our evaluations because these clearly outline the qualities that we value as a team. We think that these criteria encapsulate what it means to be an effective team member as in being reliable, productive and supportive.
@@ -67,6 +106,8 @@ Creative teams work together by working collaboratively to develop ideas togethe
 
 
 # Staging Post #1 - Tuesday 2 March 2021
+
+Responsabilities for Each Team Member: 
 ## Sport and Culture: Chris Angelov
 * What is the sport controversy that your project is focusing upon?
 * What role does culture have in the controversy? 
