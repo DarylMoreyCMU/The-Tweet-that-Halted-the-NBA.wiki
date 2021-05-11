@@ -1,2 +1,3 @@
 Yunseong Jung - 
-Undergraduate of Carnegie Mellon University as of 2021, Yunseong Jung met the team through 
+
+Undergraduate of Carnegie Mellon University as of 2021, Yunseong Jung joined the team through Sports, Culture and Conflict course. Yunseong developed the main storyboard of this project and established the majority of the storyline and details represented through VR. Yunseong also created Wireframe and the Prototype of the project with help from Natasha Puri. Yunseong managed the overall view of what the project should look like and how it should flow in terms of the story that must be told to the audience. Yunseong helped with the implementation of VR elements and gave ideas for the possible user interface that could be used in the project to finalize the overall structure of the VR experience. 
